@@ -2,6 +2,13 @@
  "canal": "@felipelanhi",
  "videos": [
   {
+   "id": "uido5St6CX8",
+   "titulo": "Chegou uma cartinha do INSS? Não guarda na gaveta",
+   "publicado": "2026-12-04",
+   "tag": "INSS",
+   "capa": "/img/yt/uido5St6CX8-b39e46.webp"
+  },
+  {
    "id": "45aK7g2mqiE",
    "titulo": "Tendinite pode ser acidente de trabalho, mesmo sem queda e sem corte",
    "publicado": "2026-11-24",
@@ -51,13 +58,6 @@
    "capa": "/img/yt/MtU7KlN61KY-38b6dc.webp"
   },
   {
-   "id": "IUbC5IPSQoQ",
-   "titulo": "INSS deu alta, empresa barrou: e agora?",
-   "publicado": "2026-11-06",
-   "tag": "INSS",
-   "capa": "/img/yt/IUbC5IPSQoQ-1858e3.webp"
-  },
-  {
    "id": "rFHr4URWFmw",
    "titulo": "5 dúvidas sobre o INSS que você não pergunta pra ninguém",
    "publicado": "2026-11-04",
@@ -90,5 +90,5 @@
    "capa": "/img/yt/TGI6pP_E7zg-919c8b.webp"
   }
  ],
- "atualizado_em": "2026-11-24T19:13Z"
+ "atualizado_em": "2026-12-05T01:41Z"
 }
